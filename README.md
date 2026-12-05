@@ -21,9 +21,7 @@ These days I split my time between building interactive experiences and figuring
 
 ### AI usage · VibeRank
 
-| Estimated AI usage cost | Tokens processed |
-| :---: | :---: |
-| ![AI Cost](https://www.viberank.app/api/badge/criticaldeveloper?metric=cost) | ![Tokens](https://www.viberank.app/api/badge/criticaldeveloper?metric=tokens) |
+[![viberank](https://www.viberank.app/api/badge/criticaldeveloper)](https://www.viberank.app/profile/criticaldeveloper)
 
 ### Featured work
 
